@@ -1,0 +1,67 @@
+/* DM Sans */
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../assets/fonts/DMSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../assets/fonts/DMSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../assets/fonts/DMSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Fredoka */
+@font-face {
+    font-family: 'Fredoka';
+    src: url('../assets/fonts/Fredoka-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fredoka';
+    src: url('../assets/fonts/Fredoka-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* CSS Reset */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Default Font Families */
+body {
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+    color: #293241;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Fredoka', sans-serif;
+    line-height: 1.2;
+}
+
+a {
+    color: #293241;
+    text-decoration: none;
+}

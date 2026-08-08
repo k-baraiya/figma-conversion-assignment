@@ -1,0 +1,359 @@
+.footer {
+    background-color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+    padding-top: 100px;
+    padding-bottom: 30px;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo img {
+    width: 170px;
+    height: 54px;
+}
+
+.footer-info {
+    display: flex;
+    gap: 64px;
+    flex-wrap: wrap;
+}
+
+.footer-info-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.footer-info-item img {
+    width: 24px;
+    height: 24px;
+    margin-top: 0;
+}
+
+.footer-info-text p {
+    margin: 0;
+    font-size: 16px;
+    color: #293241;
+    line-height: 1.5;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.footer-info-text strong {
+    color: #293241;
+    font-weight: 700;
+}
+
+.footer-info-text a {
+    color: #293241;
+    text-decoration: none;
+}
+
+.footer-divider {
+    border: none;
+    border-top: 1px dashed #C5D6EA;
+    margin: 0 0 30px 0;
+}
+
+.footer-main {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 0 80px 0;
+    min-height: 500px;
+}
+
+.footer-bg-text {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 366px;
+    font-weight: 500;
+    color: #293241;
+    white-space: nowrap;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 5%;
+}
+
+.footer-dog {
+    position: absolute;
+    bottom: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 600px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.footer-content-left {
+    position: relative;
+    z-index: 2;
+    max-width: 400px;
+}
+
+.footer-content-left h2 {
+    font-size: 32px;
+    font-weight: 500;
+    color: #293241;
+    margin: 0 0 24px 0;
+    line-height: 1.2;
+}
+
+.footer-content-left p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #293241;
+    line-height: 1.6;
+    margin: 0 0 24px 0;
+}
+
+.book-now-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 8px 8px 24px;
+    border-radius: 64px;
+    background-color: #6482AD;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.book-now-btn img {
+    width: 34px;
+    height: 34px;
+}
+
+.footer-content-right {
+    position: relative;
+    z-index: 2;
+}
+
+.subscribe-card {
+    background-color: #F7F9FC;
+    border: 1px solid #C5D6EA;
+    border-radius: 24px;
+    padding: 40px 24px 40px 26px;
+    width: 420px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+.subscribe-footmark {
+    position: absolute;
+    top: 12px;
+    right: 10px;
+    width: 44px;
+    height: 34px;
+    z-index: 0;
+}
+
+.subscribe-card h3 {
+    position: relative;
+    z-index: 1;
+    font-size: 26px;
+    font-weight: 500;
+    color: #1F2937;
+    margin: 0 0 4px 0;
+}
+
+.subscribe-card p {
+    position: relative;
+    z-index: 1;
+    font-size: 18px;
+    font-weight: 400;
+    opacity: 0.7;
+    color: #4B5563;
+    margin: 0 0 29px 0;
+    line-height: 1.5;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.subscribe-form {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.subscribe-form input {
+    padding: 16px 24px;
+    border: 1px solid #7FA1C3;
+    border-radius: 50px;
+    font-size: 16px;
+    outline: none;
+    background-color: #FFFFFF;
+    font-family: inherit;
+    color: #1F2937;
+}
+
+.subscribe-form input::placeholder {
+    color: #7FA1C3;
+}
+
+.subscribe-form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 8px 8px 24px;
+    border-radius: 64px;
+    background-color: #6482AD;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.subscribe-form button img {
+    width: 34px;
+    height: 34px;
+}
+
+.social-links {
+    display: flex;
+    gap: 32px;
+    margin-top: 83px;
+}
+
+.social-links img {
+    width: 30px;
+    height: 30px;
+}
+
+.copyright-info {
+    margin-top: 33px;
+}
+
+.copyright-info p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #293241;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.copyright-info a {
+    color: #293241;
+    text-decoration: none;
+}
+
+.developer-info {
+    margin-top: 46px;
+    text-align: right;
+}
+
+.developer-info p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #293241;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.developer-info a {
+    color: #293241;
+    text-decoration: underline;
+}
+
+@media (max-width: 1440px) {
+    .footer-bg-text {
+        font-size: 280px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .footer-info {
+        gap: 20px;
+    }
+
+    .footer-bg-text {
+        font-size: 200px;
+    }
+
+    .footer-dog {
+        height: 500px;
+    }
+
+    .footer-content-left h2 {
+        font-size: 32px;
+    }
+
+    .subscribe-card {
+        width: 340px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        gap: 60px;
+        padding: 40px 0;
+    }
+
+    .footer-dog {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        transform: none;
+        height: auto;
+        max-width: 100%;
+        order: -1;
+        margin-bottom: 40px;
+    }
+
+    .footer-bg-text {
+        font-size: 120px;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .developer-info {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .subscribe-card {
+        width: 100%;
+    }
+
+    .footer-content-left {
+        text-align: center;
+    }
+}

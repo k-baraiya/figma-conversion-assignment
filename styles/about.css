@@ -1,0 +1,81 @@
+.about {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background-image: url('../assets/images/about-us-background.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 40px;
+    border-radius: 40px;
+}
+
+.about-content {
+    max-width: 618px;
+}
+
+.about-title {
+    font-size: 46px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.about-paw-icon {
+    position: absolute;
+    top: -16px;
+    left: -30px;
+    width: 43px;
+    height: 40px;
+}
+
+.about-content p {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.about-content p:last-of-type {
+    margin-bottom: 40px;
+}
+
+.about-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 8px 8px 24px;
+    gap: 8px;
+    border-radius: 64px;
+    background: #6482AD;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+@media (max-width: 1024px) {
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 60px 40px;
+        gap: 40px;
+    }
+    .about-container > img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-title {
+        font-size: 32px;
+    }
+    .about-container {
+        padding: 40px 20px;
+    }
+}

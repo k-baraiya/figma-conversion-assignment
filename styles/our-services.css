@@ -1,0 +1,187 @@
+.our-services {
+    background-image: url('../assets/images/our-services-background-2.svg'),
+        url("../assets/images/our-services-background-1.svg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 1546px;
+    position: relative;
+    padding: 110px 0 100px;
+    margin-top: 100px;
+}
+
+.our-services::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    background: url("../assets/images/our-services-background-top.svg") top center/100% auto no-repeat;
+    z-index: 1;
+}
+
+.our-services::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    background: url("../assets/images/our-services-backgroud-bottom.svg") bottom center/100% auto no-repeat;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.dog-img {
+    position: absolute;
+    top: -125px;
+    right: 300px;
+    z-index: 2;
+}
+
+.our-services-container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.our-services-title {
+    text-align: center;
+}
+
+.our-services p {
+    font-size: 18px;
+}
+
+.our-services-icon {
+    position: absolute;
+    top: -18px;
+    left: -36px;
+    width: 44px;
+    height: 40px;
+}
+
+.our-services-title h2 {
+    display: inline-block;
+    position: relative;
+    font-size: 46px;
+    font-weight: 500;
+    margin: 0 0 20px;
+}
+
+.our-services-title p {
+    max-width: 866px;
+    margin: 0 auto;
+}
+
+.our-services-card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 77px;
+}
+
+.our-services-card-1,
+.our-services-card-2 {
+    background-color: white;
+    border: 1px solid #C5D6EA;
+    border-radius: 24px;
+    padding: 4px;
+    position: relative;
+    width: 100%;
+}
+
+.our-services-card-1 {
+    max-width: 665px;
+}
+
+.our-services-card-2 {
+    max-width: 433px;
+}
+
+.our-services-card-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px 20px 0 0;
+}
+
+.our-services-card-content {
+    padding: 28px 40px 60px 40px;
+}
+
+.our-services-card-content h3 {
+    font-weight: 500;
+    margin-bottom: 14px;
+    font-size: 36px;
+}
+
+.our-services-card-2 .our-services-card-content h3 {
+    font-size: 26px;
+}
+
+.our-services-card-btn {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 8px 8px 24px;
+    border-radius: 64px;
+    background: #6482AD;
+    font-weight: 500;
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    position: absolute;
+    bottom: 0;
+    transform: translate(0, 50%);
+}
+
+.our-services-card-btn-1 {
+    left: 40px;
+}
+
+.our-services-card-btn-2 {
+    left: 24px;
+}
+
+.our-services-card-btn img {
+    width: 34px;
+    height: 34px;
+}
+
+@media (max-width: 1024px) {
+    .our-services {
+        min-height: auto;
+    }
+
+    .our-services-card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .our-services-card-1,
+    .our-services-card-2 {
+        max-width: 600px;
+    }
+
+    .dog-img {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .our-services {
+        padding: 60px 0;
+    }
+
+    .our-services-title h2 {
+        font-size: 32px;
+    }
+
+    .our-services-card-1,
+    .our-services-card-2 {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,131 @@
+.top-bar {
+    background: #F7F9FC;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px 0;
+}
+
+.left,
+.right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 16px;
+}
+
+.label {
+    font-weight: 600;
+}
+
+.divider {
+    margin: 0 10px;
+}
+
+.nav-container {
+    padding: 24px 0 22px 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo img {
+    width: 170px;
+    height: 54px;
+    display: block;
+    object-fit: contain;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-menu a {
+    font-size: 18px;
+}
+
+.nav-menu a.active {
+    color: #EE6C4D;
+}
+
+.book-now-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 8px 8px 24px;
+    gap: 8px;
+    border-radius: 64px;
+    background: #6482AD;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.has-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #293241;
+    border-radius: 3px;
+}
+
+@media (max-width: 1024px) {
+    .nav-menu {
+        gap: 20px;
+    }
+    .nav-container {
+        padding: 20px 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar {
+        display: none;
+    }
+    .hamburger {
+        display: flex;
+    }
+    .nav-container {
+        padding: 15px 20px;
+        justify-content: space-between;
+        position: relative;
+    }
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+    }
+    .nav-menu.active {
+        display: flex;
+    }
+    .book-now-btn {
+        display: none;
+    }
+}

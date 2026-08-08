@@ -1,0 +1,138 @@
+.hero {
+    background-image: url('../assets/images/hero-background.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 0 150px 0;
+    min-height: 740px;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 150px;
+    max-width: 1360px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    width: 45%;
+}
+
+.hero-title h1 {
+    font-size: 52px;
+    font-weight: 500;
+    color: #293241;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.hero-title h1 span {
+    color: #EE6C4D;
+}
+
+.paw-icon {
+    position: absolute;
+    top: -23px;
+    left: -36px;
+    width: 43px;
+    height: 40px;
+}
+
+.hero-title p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #293241;
+    margin-bottom: 40px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 8px 8px 24px;
+    gap: 8px;
+    border-radius: 64px;
+    background: #6482AD;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.hero-image {
+    width: 45%;
+    position: relative;
+    min-height: 500px;
+}
+
+.orange-bg, .pet-border, .pets {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 100%;
+    max-width: 500px; 
+}
+
+.pet-border {
+    z-index: 1; 
+    transform: translateY(15px);
+}
+
+.orange-bg {
+    z-index: 2; 
+}
+
+.pets {
+    z-index: 3; 
+}
+
+@media (max-width: 991px) {
+    .hero-container {
+        flex-direction: column;
+        padding: 0 60px;
+        gap: 60px;
+    }
+
+    .hero-content, .hero-image {
+        width: 100%;
+    }
+
+    .hero-title h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero {
+        padding: 60px 0 150px 0;
+        min-height: auto; 
+    }
+
+    .hero-container {
+        padding: 0 24px;
+        gap: 40px;
+    }
+
+    .hero-title h1 {
+        font-size: 32px;
+    }
+
+    .hero-title p {
+        font-size: 16px;
+    }
+
+    .paw-icon {
+        width: 30px;
+        height: 28px;
+        top: -15px;
+        left: -15px;
+    }
+
+    .hero-image {
+        min-height: 350px; 
+    }
+}
